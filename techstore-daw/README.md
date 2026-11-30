@@ -40,8 +40,8 @@ La maquetación HTML y CSS ya viene dada. Vuestro trabajo consiste en implementa
    * Enviarlo oculto en el formulario de confirmar compra de `carrito.php` y validarlo antes de procesar el pedido.
 
 ## Flujo de trabajo Git
-1. Clona este repositorio o haz *fork* según indique el profesor.
-2. Crea una rama con tu nombre: `git checkout -b apellido-nombre`
+1. Clona este repositorio.
+2. Crea una rama con tu nombre: `git checkout -b apellido-nombre` (ya tenemos una carpeta para cada uno)
 3. Realiza *commits* descriptivos al finalizar cada bloque funcional.
 4. Sube junto al código una carpeta `/memoria` con un PDF (máx. 3 páginas) incluyendo capturas de:
    * DevTools (*Aplicación -> Cookies*) mostrando creación, modificación y borrado.
