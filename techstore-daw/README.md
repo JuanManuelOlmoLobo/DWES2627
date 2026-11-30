@@ -1,4 +1,4 @@
-# Proyecto DWES (8h) - TechStore DAW (UT3 + UT4)
+# Proyecto DWES - TechStore DAW (UT3 + UT4)
 
 ## Objetivo
 Desarrollar el **backend completo en PHP** de una tienda online de componentes informáticos sin base de datos, utilizando **arrays multidimensionales, funciones propias, manejo de excepciones, formularios filtrados, cookies, sesiones y protección CSRF**.
