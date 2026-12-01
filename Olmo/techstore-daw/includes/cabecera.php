@@ -3,7 +3,7 @@
 $idioma = 'es';
 $tema = 'claro';
 $visitas = 1;
-$t = $textos[$idioma];
+$t = $textos[$idioma] ;
 ?>
 <!DOCTYPE html>
 <html lang="<?php echo $idioma; ?>">
