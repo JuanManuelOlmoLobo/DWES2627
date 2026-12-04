@@ -11,22 +11,40 @@ $usuarios_base = [
 // Campos por producto: 'nombre', 'categoria' ('Procesadores', 'Graficas', 'Perifericos'), 'precio' (float), 'stock' (int)
 $catalogo_base = [
    'P01' => [
-        'nombre' => 'Envidia 5090',
+        'nombre' => 'Nvidia RTX 5090',
         'categoria' => 'Graficas',
-        'precio' => 6767.01,
-        'stock' => 27
+        'precio' => 1999.99,
+        'stock' => 10
    ],
    'P02' => [
         'nombre' => 'Intel Core i5',
         'categoria' => 'Procesadores',
-        'precio' => 140,
-        'stock' => 60
+        'precio' => 199.99,
+        'stock' => 15
    ],
    'P03' => [
         'nombre' => 'Ratón Gaming',
-        'categoria' => 'Periferico',
-        'precio' => 29.95 ,
+        'categoria' => 'Perifericos',
+        'precio' => 29.95,
         'stock' => 20
+   ],
+   'P04' => [
+        'nombre' => 'AMD Ryzen 7',
+        'categoria' => 'Procesadores',
+        'precio' => 329.99,
+        'stock' => 12
+   ],
+   'P05' => [
+        'nombre' => 'AMD Radeon RX 7800',
+        'categoria' => 'Graficas',
+        'precio' => 549.99,
+        'stock' => 8
+   ],
+   'P06' => [
+        'nombre' => 'Teclado Mecánico',
+        'categoria' => 'Perifericos',
+        'precio' => 79.99,
+        'stock' => 25
    ]
 ];
 
